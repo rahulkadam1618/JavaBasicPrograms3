@@ -22,7 +22,7 @@ public class StringReverse {
             reverse=reverse+usr_input.charAt(i);*/
 
             //with Array
-        String reverse="";
+        String reverse =" ";
         char[] arr=usr_input.toCharArray();
         for(int i=arr.length -1;i>=0;i--){
             reverse=reverse+arr[i];
